@@ -1,0 +1,4 @@
+OrderNumber_OrderNumber,OrderItemNumber,MaterialNumber_MaterialNumber,MaterialNumber_Language,MaterialDescription,Quantity,Unit,NetPrice,Plant
+4500000001,0000000010,F-10A,EN,"FIN10A,MTS-DDMRP,PD",1,PC,1,1310
+4500000001,0000000020,F-10B,EN,"FIN10B,MTS-DDMRP,PD",2,PC,2,1310
+4500000002,0000000010,F-10A,EN,"FIN10A,MTS-DDMRP,PD",3,PC,3,1310
